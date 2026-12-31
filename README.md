@@ -5635,20 +5635,20 @@ facet normal 0 0 1
 outer loop
 vertex 1.8 -5.3 2.6
 vertex 5.1 -14.9 2.6
-vertex 6.3 -15.1 2.6
+vertex 6.2 -15.1 2.6
 endloop
 endfacet
 facet normal -0 0 1
 outer loop
 vertex 1.8 -5.3 2.6
-vertex 6.3 -15.1 2.6
+vertex 6.2 -15.1 2.6
 vertex 2.1 -5.2 2.6
 endloop
 endfacet
 facet normal 0 0 -1
 outer loop
 vertex 2.1 -5.2 0
-vertex 6.3 -15.1 0
+vertex 6.2 -15.1 0
 vertex 5.1 -14.9 0
 endloop
 endfacet
@@ -5662,14 +5662,14 @@ endfacet
 facet normal -0.1 -1 0
 outer loop
 vertex 5.1 -14.9 0
-vertex 6.3 -15.1 0
-vertex 6.3 -15.1 2.6
+vertex 6.2 -15.1 0
+vertex 6.2 -15.1 2.6
 endloop
 endfacet
 facet normal -0.1 -1 0
 outer loop
 vertex 5.1 -14.9 0
-vertex 6.3 -15.1 2.6
+vertex 6.2 -15.1 2.6
 vertex 5.1 -14.9 2.6
 endloop
 endfacet
@@ -5690,7 +5690,7 @@ endfacet
 facet normal 0 0 1
 outer loop
 vertex 2.1 -5.2 2.6
-vertex 6.3 -15.1 2.6
+vertex 6.2 -15.1 2.6
 vertex 7 -14.1 2.6
 endloop
 endfacet
@@ -5705,28 +5705,28 @@ facet normal 0 0 -1
 outer loop
 vertex 2.5 -5 0
 vertex 7 -14.1 0
-vertex 6.3 -15.1 0
+vertex 6.2 -15.1 0
 endloop
 endfacet
 facet normal 0 -0 -1
 outer loop
 vertex 2.5 -5 0
-vertex 6.3 -15.1 0
+vertex 6.2 -15.1 0
 vertex 2.1 -5.2 0
 endloop
 endfacet
 facet normal 0.8 -0.6 0
 outer loop
-vertex 6.3 -15.1 0
+vertex 6.2 -15.1 0
 vertex 7 -14.1 0
 vertex 7 -14.1 2.6
 endloop
 endfacet
 facet normal 0.8 -0.6 0
 outer loop
-vertex 6.3 -15.1 0
+vertex 6.2 -15.1 0
 vertex 7 -14.1 2.6
-vertex 6.3 -15.1 2.6
+vertex 6.2 -15.1 2.6
 endloop
 endfacet
 facet normal -0.4 0.9 0
